@@ -1,0 +1,71 @@
+{
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next →",
+    "start": "Get started",
+    "slides": [
+      {
+        "titleStart": "Manage all your vehicle expenses",
+        "titleHighlight": "in one place",
+        "titleEnd": ".",
+        "description": "Maintenance, fuel, insurance and more under your control."
+      },
+      {
+        "titleStart": "Track your fuel expenses",
+        "titleHighlight": "instantly",
+        "titleEnd": ".",
+        "description": "Monitor fuel costs and manage your budget easily."
+      },
+      {
+        "titleStart": "Analyze all expenses",
+        "titleHighlight": "with reports",
+        "titleEnd": ".",
+        "description": "View monthly and yearly analytics for your vehicle costs."
+      }
+    ],
+    "cards": {
+      "maintenance": "Maintenance",
+      "fuel": "Fuel",
+      "insurance": "Insurance"
+    }
+  },
+  "login": {
+    "title": "Welcome 👋",
+    "description": "Sign in to continue managing your vehicle expenses.",
+    "email": "Email",
+    "emailPlaceholder": "example@mail.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Sign In",
+    "noAccount": "Don’t have an account?",
+    "register": "Sign Up"
+  },
+  "register": {
+    "heroTitle": "Start managing your car",
+    "heroHighlight": "today.",
+    "heroDescription": "Track maintenance, fuel, insurance and all vehicle expenses in one place.",
+    "backToLogin": "Back to login",
+    "title": "Create account",
+    "description": "Create your free account to start tracking your vehicle expenses.",
+    "name": "Full name",
+    "namePlaceholder": "John Doe",
+    "email": "Email",
+    "emailPlaceholder": "example@mail.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "confirmPassword": "Confirm password",
+    "registerButton": "Sign Up",
+    "hasAccount": "Already have an account?",
+    "login": "Sign In"
+  },
+  "forgotPassword": {
+    "back": "Back",
+    "title": "Forgot Password",
+    "description": "Enter your email address and we'll send you a password reset link.",
+    "email": "Email",
+    "emailPlaceholder": "example@mail.com",
+    "sendButton": "Send Reset Link",
+    "backToLogin": "Back to login"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "onboarding": {
+    "skip": "Atla",
+    "next": "İleri →",
+    "start": "Başlayalım",
+    "slides": [
+      {
+        "titleStart": "Aracınızın tüm giderlerini",
+        "titleHighlight": "tek yerde",
+        "titleEnd": "yönetin.",
+        "description": "Bakım, yakıt, sigorta ve daha fazlası artık kontrolünüzde."
+      },
+      {
+        "titleStart": "Yakıt harcamalarınızı",
+        "titleHighlight": "anlık takip",
+        "titleEnd": "edin.",
+        "description": "Yakıt masraflarınızı görüntüleyin ve bütçenizi kolayca yönetin."
+      },
+      {
+        "titleStart": "Tüm giderlerinizi",
+        "titleHighlight": "raporlayın",
+        "titleEnd": ".",
+        "description": "Aylık ve yıllık analizlerle aracınızın maliyetlerini net şekilde görün."
+      }
+    ],
+    "cards": {
+      "maintenance": "Bakım",
+      "fuel": "Yakıt",
+      "insurance": "Sigorta"
+    }
+  },
+  "login": {
+    "title": "Hoş geldiniz 👋",
+    "description": "Aracınızın giderlerini yönetmeye devam etmek için giriş yapın.",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@mail.com",
+    "password": "Şifre",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "Şifremi unuttum",
+    "loginButton": "Giriş Yap",
+    "noAccount": "Hesabınız yok mu?",
+    "register": "Kayıt Ol"
+  },
+  "register": {
+    "heroTitle": "Aracınızı yönetmeye",
+    "heroHighlight": "hemen başlayın.",
+    "heroDescription": "Bakım, yakıt, sigorta ve tüm araç giderlerinizi tek yerden takip edin.",
+    "backToLogin": "Girişe dön",
+    "title": "Hesap oluştur",
+    "description": "Araç giderlerinizi takip etmek için ücretsiz hesabınızı oluşturun.",
+    "name": "Ad Soyad",
+    "namePlaceholder": "Turgut Salgın",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@mail.com",
+    "password": "Şifre",
+    "passwordPlaceholder": "••••••••",
+    "confirmPassword": "Şifre Tekrar",
+    "registerButton": "Kayıt Ol",
+    "hasAccount": "Zaten hesabınız var mı?",
+    "login": "Giriş Yap"
+  },
+  "forgotPassword": {
+    "back": "Geri",
+    "title": "Şifremi Unuttum",
+    "description": "E-posta adresinizi girin. Şifre sıfırlama bağlantısını size göndereceğiz.",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@mail.com",
+    "sendButton": "Sıfırlama Bağlantısı Gönder",
+    "backToLogin": "Giriş ekranına dön"
+  }
+}
